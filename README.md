@@ -40,3 +40,19 @@ The original modules remain organized under `data_preparation/`, `radiomics/`, `
 ## License
 
 Project code is distributed under the [MIT License](LICENSE). Existing third-party notices in vendored model code remain applicable. Clinical images, individual-level data and pretrained model assets require their respective access permissions.
+
+
+## Paper
+
+[Cine Cardiac Magnetic Resonance Radiomics and Pretrained Vision Transformer Features for Identifying Late Gadolinium Enhancement in Hypertrophic Cardiomyopathy](https://pubmed.ncbi.nlm.nih.gov/43161197/), *Journal of Magnetic Resonance Imaging*, 2026.
+
+## Citation
+
+```bibtex
+@article{shi2026cine,
+  title={Cine cardiac magnetic resonance radiomics and pretrained vision transformer features for identifying late gadolinium enhancement in hypertrophic cardiomyopathy},
+  author={Shi, Shuo and Yang, Guang and Zhang, Heye and Gao, Zhifan and Wang, Jiahui and Yang, Shujuan and Bo, Kairui and Zhou, Zhen and Yu, Dexin and Chen, Zixian and Wang, Gang and Xu, Lei},
+  journal={Journal of Magnetic Resonance Imaging},
+  year={2026}
+}
+```
