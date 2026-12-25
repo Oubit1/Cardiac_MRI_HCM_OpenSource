@@ -42,6 +42,12 @@ The original modules remain organized under `data_preparation/`, `radiomics/`, `
 Project code is distributed under the [MIT License](LICENSE). Existing third-party notices in vendored model code remain applicable. Clinical images, individual-level data and pretrained model assets require their respective access permissions.
 
 
+## Results
+
+![ROC curves](assets/results_roc.png)
+
+*ROC curves of nine models for identifying late gadolinium enhancement (LGE) in hypertrophic cardiomyopathy: development out-of-fold (n=1059, left) and external test (n=309, right). Adding the cine radiomics score (Rscore) to conventional CMR variables raises the external AUC from 0.8027 to 0.8633.*
+
 ## Paper
 
 [Cine Cardiac Magnetic Resonance Radiomics and Pretrained Vision Transformer Features for Identifying Late Gadolinium Enhancement in Hypertrophic Cardiomyopathy](https://pubmed.ncbi.nlm.nih.gov/43161197/), *Journal of Magnetic Resonance Imaging*, 2026.
